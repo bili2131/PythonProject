@@ -1,0 +1,9 @@
+name,description,category,price,quantity,minimum_stock
+Stapler,Metal stapler,Office,25,15,5
+Printer Paper,500 sheets A4,Office,22,40,10
+Mouse,Wireless mouse,Electronics,79.9,12,4
+Keyboard,USB keyboard,Electronics,99,3,5
+Headphones,Over-ear headphones,Electronics,149,8,3
+Desk Lamp,LED desk lamp,Home,89,6,2
+Water Bottle,1 liter bottle,Home,35,25,8
+Broken Item,Price is not valid,Office,-3,5,1

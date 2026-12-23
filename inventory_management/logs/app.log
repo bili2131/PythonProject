@@ -1,0 +1,45 @@
+2026-12-10 19:32:14,825 | INFO | app | Server started
+2026-12-10 19:33:56,502 | INFO | app | Server started
+2026-12-10 19:41:55,662 | INFO | app | Server started
+2026-12-10 19:43:10,721 | INFO | services.order_service | OrderManager.create finished in 0.011s
+2026-12-10 19:43:47,659 | WARNING | app | GET /products/99 -> 404: Product 99 not found
+2026-12-10 19:43:55,814 | WARNING | app | GET /products/999 -> 404: Product 999 not found
+2026-12-10 19:51:54,306 | INFO | app | Server started
+2026-12-10 19:54:57,619 | INFO | app | Server started
+2026-12-10 19:55:22,835 | INFO | app | Server started
+2026-12-10 20:07:37,976 | INFO | app | Server started
+2026-12-10 20:16:17,976 | INFO | services.import_service | Import finished: 7 added, 1 errors
+2026-12-10 20:32:26,239 | INFO | app | Server started
+2026-12-10 20:33:40,782 | INFO | services.order_service | OrderManager.create finished in 0.007s
+2026-12-10 20:33:40,791 | INFO | services.order_service | OrderManager.create finished in 0.005s
+2026-12-10 20:33:40,798 | INFO | services.order_service | OrderManager.create finished in 0.004s
+2026-12-10 20:33:40,807 | INFO | services.order_service | OrderManager.create finished in 0.005s
+2026-12-10 20:33:40,817 | INFO | services.order_service | OrderManager.create finished in 0.004s
+2026-12-10 20:33:40,827 | INFO | services.order_service | OrderManager.create finished in 0.006s
+2026-12-10 20:33:40,836 | INFO | services.order_service | OrderManager.create finished in 0.005s
+2026-12-10 20:33:40,847 | INFO | services.order_service | OrderManager.create finished in 0.005s
+2026-12-10 20:33:40,855 | INFO | services.order_service | OrderManager.create finished in 0.005s
+2026-12-10 20:33:40,867 | INFO | services.order_service | OrderManager.create finished in 0.006s
+2026-12-10 20:33:40,877 | INFO | services.order_service | OrderManager.create finished in 0.006s
+2026-12-10 20:33:40,894 | INFO | services.order_service | OrderManager.create finished in 0.006s
+2026-12-10 20:33:40,905 | INFO | services.order_service | OrderManager.create finished in 0.005s
+2026-12-10 20:33:40,922 | INFO | services.order_service | OrderManager.create finished in 0.004s
+2026-12-10 20:34:18,437 | INFO | services.order_service | OrderManager.create finished in 0.004s
+2026-12-10 20:34:18,445 | INFO | services.order_service | OrderManager.create finished in 0.004s
+2026-12-10 20:34:18,455 | INFO | services.order_service | OrderManager.create finished in 0.006s
+2026-12-10 20:34:18,466 | INFO | services.order_service | OrderManager.create finished in 0.004s
+2026-12-10 20:34:18,478 | INFO | services.order_service | OrderManager.create finished in 0.005s
+2026-12-10 20:34:18,489 | INFO | services.order_service | OrderManager.create finished in 0.007s
+2026-12-10 20:34:18,499 | INFO | services.order_service | OrderManager.create finished in 0.004s
+2026-12-10 20:34:18,511 | INFO | services.order_service | OrderManager.create finished in 0.003s
+2026-12-10 20:34:18,523 | INFO | services.order_service | OrderManager.create finished in 0.006s
+2026-12-10 20:34:18,533 | INFO | services.order_service | OrderManager.create finished in 0.005s
+2026-12-10 20:34:18,546 | INFO | services.order_service | OrderManager.create finished in 0.007s
+2026-12-10 20:34:18,558 | INFO | services.order_service | OrderManager.create finished in 0.007s
+2026-12-10 20:34:18,567 | INFO | services.order_service | OrderManager.create finished in 0.005s
+2026-12-10 20:34:18,579 | INFO | services.order_service | OrderManager.create finished in 0.006s
+2026-12-10 20:34:18,592 | INFO | services.order_service | OrderManager.create finished in 0.005s
+2026-12-10 20:34:18,601 | INFO | services.order_service | OrderManager.create finished in 0.005s
+2026-12-10 20:34:49,651 | INFO | app | Server started
+2026-12-10 20:35:09,492 | INFO | matplotlib.category | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-10 20:35:09,495 | INFO | matplotlib.category | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.

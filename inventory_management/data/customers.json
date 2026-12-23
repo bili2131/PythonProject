@@ -1,0 +1,6 @@
+[
+  {"full_name": "Rivka Cohen", "email": "rivka@gmail.com", "phone": "0521112233"},
+  {"full_name": "Leah Katz", "email": "leah@gmail.com", "phone": "0532223344"},
+  {"full_name": "Chana Weiss", "email": "chana@gmail.com", "phone": "0543334455"},
+  {"full_name": "Bad Email", "email": "not-an-email", "phone": "0500000000"}
+]
